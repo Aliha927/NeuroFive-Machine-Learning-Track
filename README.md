@@ -53,9 +53,7 @@ The model was evaluated using:
 
 ### Final Accuracy
 
-**Accuracy:** `XX.XX%`
-
-*(Replace this with your actual accuracy after running the notebook.)*
+**Accuracy:** `81%`
 
 ## Confusion Matrix
 
